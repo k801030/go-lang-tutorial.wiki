@@ -1,8 +1,11 @@
 # How to Build this Application?
 
-1. use AWS ECS Fargate
+* use AWS ECS Fargate 
+  * VPC
+  * Load balancer
+  * ECR
+  * Fargate
 
-  * 123
-https://medium.com/@daniel.revie1/deploying-react-docker-image-to-aws-fargate-bf551128cb88
+Reference: https://medium.com/@daniel.revie1/deploying-react-docker-image-to-aws-fargate-bf551128cb88
 
 
